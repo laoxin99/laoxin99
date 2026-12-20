@@ -6,6 +6,8 @@
 
 ### About me
 
-Miao Lin is an independent researcher based in Canada and China. His research focuses on structural models of human behaviour, emotion systems, decision-making and the philosophy of agency. He is the author of *The Human Response Mechanism: A Structural Model of Individual Behavior*, published by Cambridge Scholars Publishing. His current research examines how pleasure and suffering arise, change and accumulate over the course of an individual’s life.
+Miao Lin is an independent researcher working in China and Canada. His research spans structural models of human behaviour, emotion systems, decision-making and the philosophy of agency. His books include *The Human Response Mechanism: A Structural Model of Individual Behavior*, *Equilibrium Studies of Suffering and Joy*, and *Sociology of Equilibrium*. *The Human Response Mechanism* was published by Cambridge Scholars Publishing. *Equilibrium Studies of Suffering and Joy* is under a publishing contract and is being prepared for publication.
 
-His book *Equilibrium Studies of Suffering and Joy* is under a publishing contract and is being prepared for publication.
+Drawing on four decades of calligraphy practice, he develops his ideas on social equilibrium and the mechanisms of human response. He is building YuanAI (ZhiNao) to explore a new path toward artificial general intelligence (AGI).
+
+His work on the equilibrium between suffering and joy aims to help people understand the difficulties they encounter in seeking joy and facing suffering.
